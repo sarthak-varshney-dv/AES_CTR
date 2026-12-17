@@ -1,0 +1,797 @@
+Command: /hwetools/work_area/frontend/sarthak/aes/AES_CTR/apb_avip-main/sim/aes_sim/./simv +UVM_TESTNAME=aes_nist_ctr_test +UVM_VERBOSITY=UVM_MEDIUM -l vcs_run.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-8_Full64; Runtime version Q-2020.03-SP2-8_Full64;  Dec 17 11:59 2026
+UVM_INFO /hwetools/synosys/installed_tools/vcs/Q-2020.03-SP2-8/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(55) @ 0: reporter [APB_MASTER_DRIVER_BFM] APB_MASTER_DRIVER_BFM
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_monitor_bfm.sv(47) @ 0: reporter [APB_MASTER_MONITOR_BFM] APB MASTER MONITOR BFM
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_agent_bfm.sv(17) @ 0: reporter [apb master agent bfm] APB MASTER AGENT BFM
+UVM_INFO @ 0: reporter [RNTST] Running test aes_nist_ctr_test...
+UVM_INFO ../../../aes3/tb/aes_scoreboard.sv(28) @ 0: uvm_test_top.env.scoreboard [AES_REF] AES reference model NIST self-test passed
+UVM_INFO ../../src/hvl_top/master/apb_master_monitor_proxy.sv(84) @ 0: uvm_test_top.env.master_agent.apb_master_mon_proxy_h [apb_master_monitor_proxy] Inside the master_monitor_proxy
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(102) @ 45000: reporter [DEBUG_MSHA] drive_apb_idle state = IDLE and state = 1
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 55000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 75000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @651                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 85000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 105000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @691                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h10                  
+  pwrite                      string         5     WRITE                 
+  pwdata                      integral       32    'h2b7e1516            
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b1111                
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 115000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 135000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @703                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h14                  
+  pwrite                      string         5     WRITE                 
+  pwdata                      integral       32    'h28aed2a6            
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b1111                
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 145000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 165000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @715                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h18                  
+  pwrite                      string         5     WRITE                 
+  pwdata                      integral       32    'habf71588            
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b1111                
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 175000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 195000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @727                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h1c                  
+  pwrite                      string         5     WRITE                 
+  pwdata                      integral       32    'h9cf4f3c             
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b1111                
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 205000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 225000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @739                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h10                  
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../../aes3/tb/aes_test_pkg.sv(88) @ 225000: uvm_test_top.env.master_agent.apb_master_seqr_h@@nist_seq [AES_DATA_CHECK] KEY0 read-as-zero matched: 0x00000000
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 235000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 255000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @753                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h14                  
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../../aes3/tb/aes_test_pkg.sv(88) @ 255000: uvm_test_top.env.master_agent.apb_master_seqr_h@@nist_seq [AES_DATA_CHECK] KEY1 read-as-zero matched: 0x00000000
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 265000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 285000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @767                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h18                  
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../../aes3/tb/aes_test_pkg.sv(88) @ 285000: uvm_test_top.env.master_agent.apb_master_seqr_h@@nist_seq [AES_DATA_CHECK] KEY2 read-as-zero matched: 0x00000000
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 295000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 315000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @781                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h1c                  
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../../aes3/tb/aes_test_pkg.sv(88) @ 315000: uvm_test_top.env.master_agent.apb_master_seqr_h@@nist_seq [AES_DATA_CHECK] KEY3 read-as-zero matched: 0x00000000
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 325000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 345000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @795                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h0                   
+  pwrite                      string         5     WRITE                 
+  pwdata                      integral       32    'h1                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b1111                
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h0                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 355000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 375000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @807                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 385000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 405000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @819                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 415000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 435000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @831                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 445000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 465000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @843                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 475000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 495000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @855                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 505000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 525000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @867                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 535000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 555000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @879                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 565000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 585000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @891                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 595000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 615000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @903                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 625000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 645000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @915                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 655000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 675000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @927                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 685000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 705000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @939                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 715000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 735000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @951                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 745000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 765000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @963                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 775000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 795000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @975                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 805000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 825000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @987                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 835000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 855000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @999                  
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 865000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 885000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1011                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 895000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 915000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1023                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 925000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 945000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1035                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 955000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 975000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1047                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 985000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1005000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1059                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1015000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1035000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1071                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1045000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1065000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1083                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1075000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1095000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1095                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1105000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1125000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1107                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1135000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1155000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1119                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1165000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1185000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1131                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1195000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1215000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1143                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_INFO ../../src/hdl_top/master_agent_bfm/apb_master_driver_bfm.sv(134) @ 1225000: reporter [DEBUG_MSHA] drive_apb_setup state = SETUP and state = 2
+UVM_INFO ../../src/hvl_top/master/apb_master_driver_proxy.sv(119) @ 1245000: uvm_test_top.env.master_agent.apb_master_drv_proxy_h [apb_master_driver_proxy] AFTER :: received req packet 
+ -------------------------------------------------------------------------
+Name                          Type           Size  Value                 
+-------------------------------------------------------------------------
+tr                            apb_master_tx  -     @1155                 
+  pselx                       string         7     SLAVE_0               
+  paddr                       integral       32    'h4                   
+  pwrite                      string         4     READ                  
+  pwdata                      integral       32    'h0                   
+  transfer_size               string         6     BIT_32                
+  pstrb                       integral       4     'b0                   
+  pprot                       string         22    PRIVILEGED_SECURE_DATA
+  prdata                      integral       32    'h8                   
+  pslverr                     string         8     NO_ERROR              
+  no_of_wait_states_detected  integral       32    'd0                   
+-------------------------------------------------------------------------
+
+UVM_FATAL ../../../aes3/tb/aes_test_pkg.sv(161) @ 1245000: uvm_test_top.env.master_agent.apb_master_seqr_h@@nist_seq [AES_KEY_TIMEOUT] KEY_READY did not assert
+UVM_INFO /hwetools/synosys/installed_tools/vcs/Q-2020.03-SP2-8/etc/uvm-1.2/base/uvm_report_catcher.svh(705) @ 1245000: reporter [UVM/REPORT/CATCHER] 
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+UVM_INFO /hwetools/synosys/installed_tools/vcs/Q-2020.03-SP2-8/etc/uvm-1.2/base/uvm_report_server.svh(894) @ 1245000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   93
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    1
+** Report counts by id
+[AES_DATA_CHECK]     4
+[AES_KEY_TIMEOUT]     1
+[AES_REF]     1
+[APB_MASTER_DRIVER_BFM]     1
+[APB_MASTER_MONITOR_BFM]     1
+[DEBUG_MSHA]    41
+[RNTST]     1
+[UVM/RELNOTES]     1
+[UVM/REPORT/CATCHER]     1
+[apb master agent bfm]     1
+[apb_master_driver_proxy]    40
+[apb_master_monitor_proxy]     1
+
+$finish called from file "/hwetools/synosys/installed_tools/vcs/Q-2020.03-SP2-8/etc/uvm-1.2/base/uvm_root.svh", line 135.
+$finish at simulation time              1245000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1245000 ps
+CPU Time:      0.770 seconds;       Data structure size:   0.7Mb
+Thu Dec 17 11:59:52 2026
