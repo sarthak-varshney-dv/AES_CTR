@@ -63,8 +63,9 @@ make run UVM_VERBOSITY=UVM_HIGH
 
 Compilation writes `vcs_compile.log`; the make run target writes
 `vcs_run.log`. The direct `./simv` command prints to the terminal unless
-`-l vcs_run.log` is added. The VCS makefile uses `-ntb_opts uvm-1.2` and the
-same `aes_compile.f` source list as the Questa setup.
+`-l vcs_run.log` is added. The VCS makefile uses `-ntb_opts uvm-1.2`, applies
+a global `1ns/1ps` timescale to avoid mixed-timescale compilation errors, and
+uses the same `aes_compile.f` source list as the Questa setup.
 
 ## QuestaSim on Windows
 

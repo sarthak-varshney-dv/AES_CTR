@@ -1,7 +1,7 @@
 VCS ?= vcs
 TEST ?= aes_nist_ctr_test
 UVM_VERBOSITY ?= UVM_MEDIUM
-VCS_FLAGS ?= -full64 -sverilog -ntb_opts uvm-1.2 -debug_access+all -debug_pp
+VCS_FLAGS ?= -full64 -sverilog -ntb_opts uvm-1.2 -debug_access+all -debug_pp -override_timescale=1ns/1ps
 
 .PHONY: compile run
 
