@@ -1,0 +1,12 @@
+VCS ?= vcs
+TEST ?= aes_nist_ctr_test
+UVM_VERBOSITY ?= UVM_MEDIUM
+VCS_FLAGS ?= -full64 -sverilog -ntb_opts uvm-1.2 -debug_access+all -debug_pp
+
+.PHONY: compile run
+
+compile:
+	$(VCS) $(VCS_FLAGS) -f aes_compile.f -o simv -l vcs_compile.log
+
+run: compile
+	./simv +UVM_TESTNAME=$(TEST) +UVM_VERBOSITY=$(UVM_VERBOSITY) -l vcs_run.log
