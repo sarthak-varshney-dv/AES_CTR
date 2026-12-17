@@ -24,6 +24,9 @@ The HDL top generates a 100 MHz APB clock and a 200 MHz crypto clock, with
 separate resets for the two domains. The APB protection enum in
 `apb_avip-main/src/globals/apb_global_pkg.sv` follows the APB `PPROT[2:0]`
 ordering expected by the AES privilege check.
+The AVIP master coverage's `PSELX` bin is set to the legal `SLAVE_0` enum
+value for this one-slave setup; the prior range included enum value zero,
+which VCS rejects as illegal.
 
 ## Suggested next additions
 
